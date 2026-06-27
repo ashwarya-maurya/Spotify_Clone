@@ -22,8 +22,6 @@ A simple **Spotify Web Player Clone** built using **HTML** and **CSS**. This pro
 
 ![Spotify Clone](./assets/preview.png)
 
-> Replace `preview.png` with your project screenshot.
-
 ## 🚀 Run Locally
 
 1. Clone the repository.
